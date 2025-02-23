@@ -1,5 +1,3 @@
-# Install Svelocker UI
-
 ## Prerequisites 
 
 The main requirement to use Svelocker is a distribution/registry conatiner setup.
