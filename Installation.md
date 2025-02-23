@@ -34,8 +34,6 @@ services:
       - /opt/docker/registry/registry.password:/auth/registry.password
       # Mount the data directory
       - /opt/docker/registry/data:/data
-      - /opt/docker/registry/config.yml:/etc/docker/registry/config.yml
-      - /opt/docker/registry/config.yml:/etc/distribution/config.yml
       - /opt/docker/registry/ssl:/certs
 ```
 
