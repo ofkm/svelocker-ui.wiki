@@ -1,4 +1,4 @@
-## Prerequisites 
+# Prerequisites 
 
 The main requirement to use Svelocker is a distribution/registry conatiner setup.
 
@@ -35,7 +35,7 @@ services:
       - /opt/docker/registry/ssl:/certs
 ```
 
-## Svelocker Install
+# Svelocker Install
 
 The easiest way to setup Svelocker is to use docker compose. Below is a Example compose.yaml file:
 
