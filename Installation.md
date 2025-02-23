@@ -11,6 +11,8 @@ REGISTRY_HTTP_HEADERS_Access-Control-Allow-Credentials: '[true]'
 REGISTRY_HTTP_HEADERS_Access-Control-Allow-Headers: '[Authorization,Accept,Cache-Control]'
 REGISTRY_HTTP_HEADERS_Access-Control-Expose-Headers: '[Docker-Content-Digest]'
 ```
+> [!IMPORTANT]
+> You can replace the Access-Control-Allow-Origin line to this `REGISTRY_HTTP_HEADERS_Access-Control-Allow-Origin: '["*"]'` lto allow traffic from all origins but this is not recommended.
 
 Below is a full example of a registry container compose file:
 
@@ -79,3 +81,6 @@ docker compose up -d
 ```
 
 You should now be able to access Svelocker at: http://localhost:3000
+
+> [!IMPORTANT]
+> **Note if your registry is secured by HTTPS then Svelocker UI need to be secured by HTTPS as well.**
