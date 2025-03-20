@@ -1,6 +1,6 @@
 # Prerequisites 
 
-The main requirement to use Svelocker is a distribution/registry conatiner setup.
+The main requirement to use Svelocker is a distribution/registry container setup.
 
 Note that you need to add the below env variables to the `Registry` container. 
 
@@ -44,7 +44,7 @@ The easiest way to setup Svelocker is to use docker compose. Below is a Example 
 ```yaml
 services:
   svelocker-ui:
-    image: ghcr.io/kmendell/svelocker-ui:latest
+    image: ghcr.io/ofkm/svelocker-ui:latest
     restart: unless-stopped
     env_file: .env
     ports:
