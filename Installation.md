@@ -19,7 +19,7 @@ Below is a full example of a registry container compose file:
 ```yaml
 services:
   registry:
-    image: registry:2
+    image: registry:3
     container_name: registry
     environment:
       REGISTRY_HTTP_HEADERS_Access-Control-Allow-Origin: '[https://svelocker.example.com]'
@@ -70,8 +70,12 @@ PUBLIC_API_URL=http://localhost:3000             # Public URL Svelocker will run
 PUBLIC_REGISTRY_USERNAME=username                # Username for registry if basic auth is enabled
 PUBLIC_REGISTRY_PASSWORD=password                # Password for registry if basic auth is enabled
 
+
 # Database
 DB_PATH=data/svelockerui.db                      # SQLite database path inside container
+
+#App Settings
+PUBLIC_LOG_LEVEL=WARN                            # Set the log level (TRACE, DEBUG, INFO, WARN, ERROR)
 ```
 
 Start the container:
